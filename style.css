@@ -1,0 +1,40 @@
+body {
+    background: #f3e5d8;
+    font-family: Arial;
+    padding: 20px;
+}
+.card {
+    background: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+}
+img {
+    width: 100%;
+    border-radius: 15px;
+}
+h1 {
+    color: #312e2c;
+}
+h2 {
+    color: #854632;
+}
+h3 {
+    color: #7a284e;
+}
+.pink-box {
+    background: #fff7fb;
+    padding: 15px;
+    border-radius: 10px;
+}
+table {
+    width: 100%;
+}
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+td b {
+    color: #854632;
+}
